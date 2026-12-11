@@ -20,7 +20,7 @@ const mono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Mahbub Hassan | I build voice agents and the AI products around them',
+    default: 'Mahbub Hassan | AI/ML Engineer and Tech Lead',
     template: '%s | Mahbub Hassan',
   },
   description:
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
     types: { 'application/rss+xml': `${SITE_URL}/rss.xml` },
   },
   openGraph: {
-    title: 'Mahbub Hassan',
-    description: 'I build voice agents and the AI products around them.',
+    title: 'Mahbub Hassan | AI/ML Engineer and Tech Lead',
+    description: 'AI/ML engineer: model training, LLMs, voice agents, and the apps around them.',
     url: SITE_URL,
     siteName: 'Mahbub Hassan',
     images: [{ url: '/mahbub-hassan-square.jpg', width: 512, height: 512 }],
