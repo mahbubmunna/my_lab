@@ -38,6 +38,21 @@ const work: WorkItem[] = [
     cta: 'Read the case study',
   },
   {
+    name: 'Bengali Voice Model',
+    line: 'Fine-tuning an open speech model to speak Bangladeshi Bengali',
+    status: 'Research · training',
+    live: false,
+    description:
+      'I fine-tuned an open text-to-speech model on my own GPU in two stages, on up to 25 hours of curated Bengali audio. I built a held-out test that caught a bug the training loss hid, and an auto-resume setup that survived a crashing machine.',
+    facts: [
+      { label: 'Error rate', value: '1.41 to 0.16 (CER)' },
+      { label: 'Data', value: '25 h of Bangladeshi audio' },
+      { label: 'Built with', value: 'PyTorch, F5-TTS, Whisper' },
+    ],
+    href: '/blog/teaching-a-model-bangladeshi-bengali',
+    cta: 'Read the write-up',
+  },
+  {
     name: 'CauseList Pro',
     line: 'Court case alerts and cited law answers for lawyers in Bangladesh',
     status: 'In development',
