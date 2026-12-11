@@ -33,7 +33,7 @@ export default function Footer() {
         <div className="flex flex-wrap justify-between gap-8 border-t pt-10 pb-14">
           <div className="flex max-w-sm flex-col gap-2 text-[15px]">
             <p className="text-foreground font-medium">
-              Mahbub Hassan <span className="text-muted-foreground">· AI Product Engineer</span>
+              Mahbub Hassan <span className="text-muted-foreground">· AI/ML Engineer</span>
             </p>
             <p className="text-muted-foreground">
               Voice agents, AI products, and the apps around them.

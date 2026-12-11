@@ -32,7 +32,7 @@ export default function AboutPage() {
         <div>
           <h1 className="text-foreground mb-1 text-4xl">About</h1>
           <p className="text-muted-foreground">
-            AI product engineer. I build voice agents, and the products around them.
+            AI/ML engineer. I build voice agents, and the products around them.
           </p>
         </div>
       </header>
@@ -42,7 +42,7 @@ export default function AboutPage() {
           The short version
         </p>
         <p>
-          I&apos;m an AI product engineer. For the past 2+ years I&apos;ve worked
+          I&apos;m an AI/ML engineer. For the past 2+ years I&apos;ve worked
           in AI and the backend behind it: voice agents, private document
           search, and the systems that keep them running. That sits on 7+ years
           of shipping mobile and web apps. The longer story is below, if you

@@ -38,7 +38,7 @@ export default function HeroSection() {
             <div className="flex min-w-0 flex-col gap-1">
               <p className="m-0 flex flex-col text-[17px] leading-tight font-medium tracking-[-0.02em]">
                 <span className="text-foreground">Mahbub Hassan</span>
-                <span className="text-muted-foreground">AI Product Engineer</span>
+                <span className="text-muted-foreground">AI/ML Engineer</span>
               </p>
               <p className="text-muted-foreground m-0 font-mono text-xs leading-relaxed">
                 Technical Lead @ FairPattern (US)&nbsp;·&nbsp;Remote
@@ -61,7 +61,7 @@ export default function HeroSection() {
           <figcaption className="flex flex-col gap-3.5">
             <span className="flex flex-col text-[22px] leading-tight font-medium tracking-[-0.02em]">
               <span className="text-foreground">Mahbub Hassan</span>
-              <span className="text-subtle">AI Product Engineer</span>
+              <span className="text-subtle">AI/ML Engineer</span>
             </span>
             <span className="text-muted-foreground font-mono text-[13px] leading-relaxed">
               Technical Lead @ FairPattern (US)&nbsp;·&nbsp;Remote
